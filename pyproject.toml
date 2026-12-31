@@ -1,0 +1,25 @@
+[project]
+name = "zonedrift"
+version = "0.1.0"
+description = "Finds saved meetings that will ring at the wrong hour because a country changed its clocks"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = []
+
+[project.scripts]
+zonedrift = "zonedrift.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "python-dateutil>=2.9"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zonedrift"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

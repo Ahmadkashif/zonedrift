@@ -1,0 +1,1289 @@
+{
+ "habits": {
+  "meetings": 235696,
+  "zones": 418,
+  "wrong": {
+   "never": 2757,
+   "once a year": 1753,
+   "every 90 days": 954,
+   "every 30 days": 775,
+   "every 7 days": 724,
+   "every day": 712
+  },
+  "zones_hit": {
+   "never": 61,
+   "once a year": 51,
+   "every 90 days": 29,
+   "every 30 days": 20,
+   "every 7 days": 14,
+   "every day": 7
+  },
+  "minutes": {
+   "30": 166,
+   "60": 2338,
+   "180": 253
+  },
+  "worst": [
+   [
+    "Antarctica/Vostok",
+    465
+   ],
+   [
+    "Antarctica/Casey",
+    253
+   ],
+   [
+    "Antarctica/Macquarie",
+    157
+   ],
+   [
+    "Europe/Volgograd",
+    103
+   ],
+   [
+    "Africa/Sao_Tome",
+    102
+   ],
+   [
+    "Asia/Pyongyang",
+    80
+   ],
+   [
+    "America/Port-au-Prince",
+    69
+   ],
+   [
+    "Pacific/Norfolk",
+    62
+   ],
+   [
+    "Asia/Qyzylorda",
+    52
+   ],
+   [
+    "America/Ojinaga",
+    52
+   ],
+   [
+    "Asia/Magadan",
+    51
+   ],
+   [
+    "Africa/Juba",
+    51
+   ]
+  ]
+ },
+ "shortcuts": {
+  "meetings": 235872,
+  "wrong": 2317,
+  "found": {
+   "zonedrift": {
+    "found": 966,
+    "missed": 1351,
+    "false alarms": 42
+   },
+   "flag zones whose clock differs on the day of the check": {
+    "found": 639,
+    "missed": 1678,
+    "false alarms": 505
+   },
+   "flag every meeting in a zone whose data changed": {
+    "found": 1013,
+    "missed": 1304,
+    "false alarms": 6111
+   },
+   "never check": {
+    "found": 0,
+    "missed": 2317,
+    "false alarms": 0
+   }
+  }
+ },
+ "warnings": [
+  {
+   "release": "2015b",
+   "day": "2015-03-19",
+   "zone": "Asia/Ulaanbaatar",
+   "first": "2015-03-28",
+   "notice": 9,
+   "minutes": 60,
+   "why": "Mongolia will start observing DST again this year, from the last Saturday in March at 02:00 to the last Saturday in September at 00:00."
+  },
+  {
+   "release": "2015b",
+   "day": "2015-03-19",
+   "zone": "Asia/Hovd",
+   "first": "2015-03-28",
+   "notice": 9,
+   "minutes": 60,
+   "why": "Mongolia will start observing DST again this year, from the last Saturday in March at 02:00 to the last Saturday in September at 00:00."
+  },
+  {
+   "release": "2015b",
+   "day": "2015-03-19",
+   "zone": "Asia/Gaza",
+   "first": "2015-03-27",
+   "notice": 8,
+   "minutes": -60,
+   "why": "Palestine will start DST on March 28, not March 27. Also, correct the fall 2014 transition from September 26 to October 24. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2015b",
+   "day": "2015-03-19",
+   "zone": "Asia/Hebron",
+   "first": "2015-03-27",
+   "notice": 8,
+   "minutes": -60,
+   "why": "Palestine will start DST on March 28, not March 27. Also, correct the fall 2014 transition from September 26 to October 24. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2015c",
+   "day": "2015-04-11",
+   "zone": "Africa/Cairo",
+   "first": "2015-04-24",
+   "notice": 13,
+   "minutes": -60,
+   "why": "Egypt's spring-forward transition is at 24:00 on April's last Thursday, not 00:00 on April's last Friday. 2015's transition will therefore be on Thursday, April 30 at 24:00, not Friday, April 24 at 00:00. Similar fixes apply to 2026, 2037, 2043, etc."
+  },
+  {
+   "release": "2015d",
+   "day": "2015-04-24",
+   "zone": "Africa/Cairo",
+   "first": "2015-05-01",
+   "notice": 7,
+   "minutes": -60,
+   "why": "Egypt will not observe DST in 2015 and will consider canceling it permanently. For now, assume no DST indefinitely."
+  },
+  {
+   "release": "2015e",
+   "day": "2015-06-13",
+   "zone": "Africa/El_Aaiun",
+   "first": "2015-06-13",
+   "notice": 0,
+   "minutes": 60,
+   "why": "Morocco will suspend DST from 2015-06-14 03:00 through 2015-07-19 02:00, not 06-13 and 07-18 as we had guessed."
+  },
+  {
+   "release": "2015e",
+   "day": "2015-06-13",
+   "zone": "America/Cayman",
+   "first": "2016-03-13",
+   "notice": 274,
+   "minutes": 60,
+   "why": "Assume Cayman Islands will observe DST starting next year, using US rules. Although it isn't guaranteed, it is the most likely."
+  },
+  {
+   "release": "2015e",
+   "day": "2015-06-13",
+   "zone": "Africa/Casablanca",
+   "first": "2015-06-13",
+   "notice": 0,
+   "minutes": 60,
+   "why": "Morocco will suspend DST from 2015-06-14 03:00 through 2015-07-19 02:00, not 06-13 and 07-18 as we had guessed."
+  },
+  {
+   "release": "2015f",
+   "day": "2015-08-10",
+   "zone": "Asia/Pyongyang",
+   "first": "2015-08-15",
+   "notice": 5,
+   "minutes": -30,
+   "why": "North Korea switches to +0830 on 2015-08-15. The abbreviation remains \"KST\"."
+  },
+  {
+   "release": "2015f",
+   "day": "2015-08-10",
+   "zone": "America/Montevideo",
+   "first": "2015-10-04",
+   "notice": 55,
+   "minutes": -60,
+   "why": "Uruguay no longer observes DST."
+  },
+  {
+   "release": "2015g",
+   "day": "2015-10-01",
+   "zone": "Pacific/Fiji",
+   "first": "2016-01-17",
+   "notice": 108,
+   "minutes": -60,
+   "why": "Fiji's 2016 fall-back transition is scheduled for January 17, not 24."
+  },
+  {
+   "release": "2015g",
+   "day": "2015-10-01",
+   "zone": "Pacific/Norfolk",
+   "first": "2015-10-04",
+   "notice": 3,
+   "minutes": -30,
+   "why": "Norfolk moves from +1130 to +1100 on 2015-10-04 at 02:00 local time."
+  },
+  {
+   "release": "2015g",
+   "day": "2015-10-01",
+   "zone": "Europe/Istanbul",
+   "first": "2015-10-25",
+   "notice": 24,
+   "minutes": 60,
+   "why": "Turkey's 2015 fall-back transition is scheduled for Nov. 8, not Oct. 25."
+  },
+  {
+   "release": "2016a",
+   "day": "2016-01-26",
+   "zone": "America/Cayman",
+   "first": "2016-03-13",
+   "notice": 47,
+   "minutes": -60,
+   "why": "America/Cayman will not observe daylight saving this year after all. Revert our guess that it would."
+  },
+  {
+   "release": "2016a",
+   "day": "2016-01-26",
+   "zone": "Asia/Chita",
+   "first": "2016-03-27",
+   "notice": 61,
+   "minutes": 60,
+   "why": "Asia/Chita switches from +0800 to +0900 on 2016-03-27 at 02:00."
+  },
+  {
+   "release": "2016a",
+   "day": "2016-01-26",
+   "zone": "America/Metlakatla",
+   "first": "2015-11-27",
+   "notice": -60,
+   "minutes": -60,
+   "why": "America/Metlakatla switched from PST all year to AKST/AKDT on 2015-11-01 at 02:00."
+  },
+  {
+   "release": "2016b",
+   "day": "2016-03-12",
+   "zone": "America/Port-au-Prince",
+   "first": "2016-03-13",
+   "notice": 1,
+   "minutes": -60,
+   "why": "Haiti will not observe DST in 2016."
+  },
+  {
+   "release": "2016b",
+   "day": "2016-03-12",
+   "zone": "Asia/Gaza",
+   "first": "2017-03-25",
+   "notice": 378,
+   "minutes": 60,
+   "why": "Palestine's spring-forward transition on 2016-03-26 is at 01:00, not 00:00. Guess future transitions will be March's last Saturday at 01:00, not March's last Friday at 24:00."
+  },
+  {
+   "release": "2016b",
+   "day": "2016-03-12",
+   "zone": "Asia/Hebron",
+   "first": "2017-03-25",
+   "notice": 378,
+   "minutes": 60,
+   "why": "Palestine's spring-forward transition on 2016-03-26 is at 01:00, not 00:00. Guess future transitions will be March's last Saturday at 01:00, not March's last Friday at 24:00."
+  },
+  {
+   "release": "2016b",
+   "day": "2016-03-12",
+   "zone": "Asia/Sakhalin",
+   "first": "2016-03-27",
+   "notice": 15,
+   "minutes": 60,
+   "why": "New zones Europe/Astrakhan and Europe/Ulyanovsk for Astrakhan and Ulyanovsk Oblasts, Russia, both of which will switch from +03 to +04 on 2016-03-27 at 02:00 local time. They need distinct zones since their post-1970 histories disagree. New zone Asia/Barnaul for Altai Krai and Altai Republic, Russia, which will switch from +06 to +07 on the same date and local time. The Astrakhan change is already official; the others have passed the first reading in the State Duma and are extremely likely. Also, Asia/Sakhalin moves from +10 to +11 on 2016-03-27 at 02:00."
+  },
+  {
+   "release": "2016c",
+   "day": "2016-03-23",
+   "zone": "Antarctica/Palmer",
+   "first": "2016-05-15",
+   "notice": 53,
+   "minutes": -60,
+   "why": "Chile reverts from permanent to seasonal DST. Guess that future transitions are August's and May's second Saturdays at 24:00 mainland time. Also, call the period from 2014-09-07 through 2016-05-14 daylight saving time instead of standard time, as that seems more appropriate now."
+  },
+  {
+   "release": "2016c",
+   "day": "2016-03-23",
+   "zone": "Asia/Baku",
+   "first": "2016-03-27",
+   "notice": 4,
+   "minutes": -60,
+   "why": "Azerbaijan no longer observes DST."
+  },
+  {
+   "release": "2016c",
+   "day": "2016-03-23",
+   "zone": "America/Santiago",
+   "first": "2016-05-15",
+   "notice": 53,
+   "minutes": -60,
+   "why": "Chile reverts from permanent to seasonal DST. Guess that future transitions are August's and May's second Saturdays at 24:00 mainland time. Also, call the period from 2014-09-07 through 2016-05-14 daylight saving time instead of standard time, as that seems more appropriate now."
+  },
+  {
+   "release": "2016c",
+   "day": "2016-03-23",
+   "zone": "Pacific/Easter",
+   "first": "2016-05-15",
+   "notice": 53,
+   "minutes": -60,
+   "why": "Chile reverts from permanent to seasonal DST. Guess that future transitions are August's and May's second Saturdays at 24:00 mainland time. Also, call the period from 2014-09-07 through 2016-05-14 daylight saving time instead of standard time, as that seems more appropriate now."
+  },
+  {
+   "release": "2016d",
+   "day": "2016-04-17",
+   "zone": "Asia/Magadan",
+   "first": "2016-04-24",
+   "notice": 7,
+   "minutes": 60,
+   "why": "Asia/Magadan switches from +10 to +11 on 2016-04-24 at 02:00."
+  },
+  {
+   "release": "2016d",
+   "day": "2016-04-17",
+   "zone": "America/Caracas",
+   "first": "2016-05-01",
+   "notice": 14,
+   "minutes": 30,
+   "why": "America/Caracas switches from -0430 to -04 on 2016-05-01 at 02:30."
+  },
+  {
+   "release": "2016e",
+   "day": "2016-06-14",
+   "zone": "Africa/Cairo",
+   "first": "2016-07-08",
+   "notice": 24,
+   "minutes": 60,
+   "why": "Africa/Cairo observes DST in 2016 from July 7 to the end of October. Guess October 27 and 24:00 transitions. For future years, guess April's last Thursday to October's last Thursday except for Ramadan."
+  },
+  {
+   "release": "2016f",
+   "day": "2016-07-05",
+   "zone": "Africa/Cairo",
+   "first": "2016-07-08",
+   "notice": 3,
+   "minutes": -60,
+   "why": "The Egyptian government changed its mind on short notice, and Africa/Cairo will not introduce DST starting 2016-07-07 after all."
+  },
+  {
+   "release": "2016f",
+   "day": "2016-07-05",
+   "zone": "Asia/Novosibirsk",
+   "first": "2016-07-24",
+   "notice": 19,
+   "minutes": 60,
+   "why": "Asia/Novosibirsk switches from +06 to +07 on 2016-07-24 at 02:00."
+  },
+  {
+   "release": "2016g",
+   "day": "2016-09-13",
+   "zone": "Europe/Istanbul",
+   "first": "2016-10-30",
+   "notice": 47,
+   "minutes": 60,
+   "why": "Turkey switched from EET/EEST (+02/+03) to permanent +03, effective 2016-09-07. Use \"+03\" rather than an invented abbreviation for the new time."
+  },
+  {
+   "release": "2016h",
+   "day": "2016-10-19",
+   "zone": "Asia/Gaza",
+   "first": "2016-10-21",
+   "notice": 2,
+   "minutes": 60,
+   "why": "Asia/Gaza and Asia/Hebron end DST on 2016-10-29 at 01:00, not 2016-10-21 at 00:00. Predict that future fall transitions will be on the last Saturday of October at 01:00, which is consistent with predicted spring transitions on the last Saturday of March."
+  },
+  {
+   "release": "2016h",
+   "day": "2016-10-19",
+   "zone": "Asia/Hebron",
+   "first": "2016-10-21",
+   "notice": 2,
+   "minutes": 60,
+   "why": "Asia/Gaza and Asia/Hebron end DST on 2016-10-29 at 01:00, not 2016-10-21 at 00:00. Predict that future fall transitions will be on the last Saturday of October at 01:00, which is consistent with predicted spring transitions on the last Saturday of March."
+  },
+  {
+   "release": "2016i",
+   "day": "2016-11-01",
+   "zone": "Antarctica/Casey",
+   "first": "2016-10-22",
+   "notice": -10,
+   "minutes": 180,
+   "why": "Antarctica/Casey switched from +08 to +11 on 2016-10-22."
+  },
+  {
+   "release": "2016i",
+   "day": "2016-11-01",
+   "zone": "Pacific/Tongatapu",
+   "first": "2016-11-06",
+   "notice": 5,
+   "minutes": 60,
+   "why": "Pacific/Tongatapu begins DST on 2016-11-06 at 02:00, ending on 2017-01-15 at 03:00. Assume future observances in Tonga will be from the first Sunday in November through the third Sunday in January, like Fiji. Switch to numeric time zone abbreviations for this zone."
+  },
+  {
+   "release": "2017a",
+   "day": "2017-02-28",
+   "zone": "Antarctica/Palmer",
+   "first": "2017-05-14",
+   "notice": 75,
+   "minutes": 60,
+   "why": "Chile's Region of Magallanes moves from -04/-03 to -03 year-round. Its clocks diverge from America/Santiago starting 2017-05-13 at 23:00, hiving off a new zone America/Punta_Arenas. Although the Chilean government says this change expires in May 2019, for now assume it's permanent. This also affects Antarctica/Palmer."
+  },
+  {
+   "release": "2017a",
+   "day": "2017-02-28",
+   "zone": "Asia/Ulaanbaatar",
+   "first": "2017-03-25",
+   "notice": 25,
+   "minutes": -60,
+   "why": "Mongolia no longer observes DST."
+  },
+  {
+   "release": "2017a",
+   "day": "2017-02-28",
+   "zone": "Asia/Hovd",
+   "first": "2017-03-25",
+   "notice": 25,
+   "minutes": -60,
+   "why": "Mongolia no longer observes DST."
+  },
+  {
+   "release": "2017b",
+   "day": "2017-03-17",
+   "zone": "America/Port-au-Prince",
+   "first": "2017-03-12",
+   "notice": -5,
+   "minutes": 60,
+   "why": "Haiti resumed observance of DST in 2017."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "Asia/Famagusta",
+   "first": "2017-10-29",
+   "notice": 9,
+   "minutes": -60,
+   "why": "Northern Cyprus has decided to resume EU rules starting 2017-10-29, thus reinstituting winter time."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "Pacific/Fiji",
+   "first": "2018-01-14",
+   "notice": 86,
+   "minutes": -60,
+   "why": "Fiji ends DST 2018-01-14 instead of the 2018-01-21 previously predicted. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "Africa/Windhoek",
+   "first": "2018-04-01",
+   "notice": 163,
+   "minutes": 60,
+   "why": "Namibia will switch from +01 with DST to +02 all year on 2017-09-03 at 02:00. This affects UT offsets starting 2018-04-01 at 02:00."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "Africa/Khartoum",
+   "first": "2017-11-01",
+   "notice": 12,
+   "minutes": -60,
+   "why": "Sudan will switch from +03 to +02 on 2017-11-01. South Sudan is not switching, so Africa/Juba is no longer a link to Africa/Khartoum."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "America/Grand_Turk",
+   "first": "2018-11-04",
+   "notice": 380,
+   "minutes": -60,
+   "why": "Turks & Caicos will switch from -04 all year to -05 with US DST on 2018-03-11 at 03:00. This affects UT offsets starting 2018-11-04 at 02:00."
+  },
+  {
+   "release": "2017c",
+   "day": "2017-10-20",
+   "zone": "Pacific/Tongatapu",
+   "first": "2017-11-05",
+   "notice": 16,
+   "minutes": -60,
+   "why": "Tonga has likely ended its experiment with DST, and will not adjust its clocks on 2017-11-05. Although Tonga has not announced whether it will continue to observe DST, the IATA is assuming that it will not."
+  },
+  {
+   "release": "2018a",
+   "day": "2018-01-12",
+   "zone": "America/Sao_Paulo",
+   "first": "2018-10-21",
+   "notice": 282,
+   "minutes": -60,
+   "why": "Starting in 2018 southern Brazil will begin DST on November's first Sunday instead of October's third Sunday."
+  },
+  {
+   "release": "2018a",
+   "day": "2018-01-12",
+   "zone": "America/Campo_Grande",
+   "first": "2018-10-21",
+   "notice": 282,
+   "minutes": -60,
+   "why": "Starting in 2018 southern Brazil will begin DST on November's first Sunday instead of October's third Sunday."
+  },
+  {
+   "release": "2018a",
+   "day": "2018-01-12",
+   "zone": "America/Cuiaba",
+   "first": "2018-10-21",
+   "notice": 282,
+   "minutes": -60,
+   "why": "Starting in 2018 southern Brazil will begin DST on November's first Sunday instead of October's third Sunday."
+  },
+  {
+   "release": "2018a",
+   "day": "2018-01-12",
+   "zone": "Africa/Sao_Tome",
+   "first": "2018-01-01",
+   "notice": -11,
+   "minutes": 60,
+   "why": "São Tomé and Príncipe switched from +00 to +01 on 2018-01-01 at 01:00."
+  },
+  {
+   "release": "2018d",
+   "day": "2018-03-22",
+   "zone": "Antarctica/Casey",
+   "first": "2018-03-11",
+   "notice": -11,
+   "minutes": -180,
+   "why": "Casey Station in Antarctica changed from +11 to +08 on 2018-03-11 at 04:00."
+  },
+  {
+   "release": "2018d",
+   "day": "2018-03-22",
+   "zone": "Asia/Gaza",
+   "first": "2018-03-24",
+   "notice": 2,
+   "minutes": 60,
+   "why": "In 2018, Palestine starts DST on March 24, not March 31. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2018d",
+   "day": "2018-03-22",
+   "zone": "Asia/Hebron",
+   "first": "2018-03-24",
+   "notice": 2,
+   "minutes": 60,
+   "why": "In 2018, Palestine starts DST on March 24, not March 31. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2018e",
+   "day": "2018-05-01",
+   "zone": "Asia/Pyongyang",
+   "first": "2018-05-05",
+   "notice": 4,
+   "minutes": 30,
+   "why": "North Korea switches back to +09 on 2018-05-05."
+  },
+  {
+   "release": "2018f",
+   "day": "2018-10-18",
+   "zone": "America/Santiago",
+   "first": "2019-04-07",
+   "notice": 171,
+   "minutes": -60,
+   "why": "Most of Chile will end DST on the first Saturday in April at 24:00 mainland time, and resume DST on the first Saturday in September at 24:00 mainland time. The changes are effective from 2019-04-06, and do not affect the Magallanes region modeled by America/Punta_Arenas. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2018f",
+   "day": "2018-10-18",
+   "zone": "Pacific/Easter",
+   "first": "2019-04-07",
+   "notice": 171,
+   "minutes": -60,
+   "why": "Most of Chile will end DST on the first Saturday in April at 24:00 mainland time, and resume DST on the first Saturday in September at 24:00 mainland time. The changes are effective from 2019-04-06, and do not affect the Magallanes region modeled by America/Punta_Arenas. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2018f",
+   "day": "2018-10-18",
+   "zone": "Pacific/Fiji",
+   "first": "2019-01-13",
+   "notice": 87,
+   "minutes": -60,
+   "why": "Fiji ends DST 2019-01-13 instead of the 2019-01-20 previously predicted. Adjust future predictions accordingly."
+  },
+  {
+   "release": "2018f",
+   "day": "2018-10-18",
+   "zone": "Europe/Volgograd",
+   "first": "2018-10-28",
+   "notice": 10,
+   "minutes": 60,
+   "why": "Volgograd moves from +03 to +04 on 2018-10-28 at 02:00."
+  },
+  {
+   "release": "2018g",
+   "day": "2018-10-26",
+   "zone": "Africa/El_Aaiun",
+   "first": "2018-10-28",
+   "notice": 2,
+   "minutes": 60,
+   "why": "Morocco switches to permanent +01 on 2018-10-28."
+  },
+  {
+   "release": "2018g",
+   "day": "2018-10-26",
+   "zone": "Africa/Casablanca",
+   "first": "2018-10-28",
+   "notice": 2,
+   "minutes": 60,
+   "why": "Morocco switches to permanent +01 on 2018-10-28."
+  },
+  {
+   "release": "2018h",
+   "day": "2018-12-23",
+   "zone": "Africa/El_Aaiun",
+   "first": "2019-05-05",
+   "notice": 133,
+   "minutes": -60,
+   "why": "Guess Morocco will continue to adjust clocks around Ramadan."
+  },
+  {
+   "release": "2018h",
+   "day": "2018-12-23",
+   "zone": "Asia/Qyzylorda",
+   "first": "2018-12-21",
+   "notice": -2,
+   "minutes": -60,
+   "why": "Qyzylorda, Kazakhstan moved from +06 to +05 on 2018-12-21."
+  },
+  {
+   "release": "2018h",
+   "day": "2018-12-23",
+   "zone": "Africa/Casablanca",
+   "first": "2019-05-05",
+   "notice": 133,
+   "minutes": -60,
+   "why": "Guess Morocco will continue to adjust clocks around Ramadan."
+  },
+  {
+   "release": "2018h",
+   "day": "2018-12-23",
+   "zone": "America/Metlakatla",
+   "first": "2018-11-04",
+   "notice": -49,
+   "minutes": 60,
+   "why": "Metlakatla, Alaska observes PST this winter only."
+  },
+  {
+   "release": "2018i",
+   "day": "2018-12-30",
+   "zone": "Africa/Sao_Tome",
+   "first": "2019-01-01",
+   "notice": 2,
+   "minutes": -60,
+   "why": "São Tomé and Príncipe switches from +01 to +00 on 2019-01-01."
+  },
+  {
+   "release": "2019a",
+   "day": "2019-03-25",
+   "zone": "Asia/Gaza",
+   "first": "2019-03-23",
+   "notice": -2,
+   "minutes": -60,
+   "why": "Palestine \"springs forward\" on 2019-03-30 instead of 2019-03-23."
+  },
+  {
+   "release": "2019a",
+   "day": "2019-03-25",
+   "zone": "Asia/Hebron",
+   "first": "2019-03-23",
+   "notice": -2,
+   "minutes": -60,
+   "why": "Palestine \"springs forward\" on 2019-03-30 instead of 2019-03-23."
+  },
+  {
+   "release": "2019b",
+   "day": "2019-07-01",
+   "zone": "America/Sao_Paulo",
+   "first": "2019-11-03",
+   "notice": 125,
+   "minutes": -60,
+   "why": "Brazil no longer observes DST."
+  },
+  {
+   "release": "2019b",
+   "day": "2019-07-01",
+   "zone": "America/Campo_Grande",
+   "first": "2019-11-03",
+   "notice": 125,
+   "minutes": -60,
+   "why": "Brazil no longer observes DST."
+  },
+  {
+   "release": "2019b",
+   "day": "2019-07-01",
+   "zone": "America/Cuiaba",
+   "first": "2019-11-03",
+   "notice": 125,
+   "minutes": -60,
+   "why": "Brazil no longer observes DST."
+  },
+  {
+   "release": "2019b",
+   "day": "2019-07-01",
+   "zone": "Asia/Gaza",
+   "first": "2020-03-27",
+   "notice": 270,
+   "minutes": 60,
+   "why": "Palestine's 2019 spring-forward transition was on 03-29, not 03-30."
+  },
+  {
+   "release": "2019b",
+   "day": "2019-07-01",
+   "zone": "Asia/Hebron",
+   "first": "2020-03-27",
+   "notice": 270,
+   "minutes": 60,
+   "why": "Palestine's 2019 spring-forward transition was on 03-29, not 03-30."
+  },
+  {
+   "release": "2019c",
+   "day": "2019-09-11",
+   "zone": "Pacific/Fiji",
+   "first": "2019-11-03",
+   "notice": 53,
+   "minutes": -60,
+   "why": "Fiji observes DST from 2019-11-10 to 2020-01-12."
+  },
+  {
+   "release": "2019c",
+   "day": "2019-09-11",
+   "zone": "Pacific/Norfolk",
+   "first": "2019-10-06",
+   "notice": 25,
+   "minutes": 60,
+   "why": "Norfolk Island starts observing Australian-style DST."
+  },
+  {
+   "release": "2020a",
+   "day": "2020-04-23",
+   "zone": "America/Whitehorse",
+   "first": "2020-11-01",
+   "notice": 192,
+   "minutes": 60,
+   "why": "Canada's Yukon advanced to -07 year-round on 2020-03-08."
+  },
+  {
+   "release": "2020a",
+   "day": "2020-04-23",
+   "zone": "America/Dawson",
+   "first": "2020-11-01",
+   "notice": 192,
+   "minutes": 60,
+   "why": "Canada's Yukon advanced to -07 year-round on 2020-03-08."
+  },
+  {
+   "release": "2020a",
+   "day": "2020-04-23",
+   "zone": "Africa/El_Aaiun",
+   "first": "2020-05-24",
+   "notice": 31,
+   "minutes": -60,
+   "why": "Morocco springs forward on 2020-05-31, not 2020-05-24."
+  },
+  {
+   "release": "2020a",
+   "day": "2020-04-23",
+   "zone": "Africa/Casablanca",
+   "first": "2020-05-24",
+   "notice": 31,
+   "minutes": -60,
+   "why": "Morocco springs forward on 2020-05-31, not 2020-05-24."
+  },
+  {
+   "release": "2020b",
+   "day": "2020-10-06",
+   "zone": "Antarctica/Casey",
+   "first": "2020-10-04",
+   "notice": -2,
+   "minutes": 180,
+   "why": "Casey, Antarctica is at +08 in winter and +11 in summer."
+  },
+  {
+   "release": "2020b",
+   "day": "2020-10-06",
+   "zone": "Antarctica/Macquarie",
+   "first": "2020-08-07",
+   "notice": -60,
+   "minutes": -60,
+   "why": "Macquarie Island has stayed in sync with Tasmania since 2011."
+  },
+  {
+   "release": "2020c",
+   "day": "2020-10-16",
+   "zone": "Pacific/Fiji",
+   "first": "2020-11-08",
+   "notice": 23,
+   "minutes": -60,
+   "why": "Fiji starts DST later than usual, on 2020-12-20."
+  },
+  {
+   "release": "2020d",
+   "day": "2020-10-21",
+   "zone": "Asia/Gaza",
+   "first": "2020-10-24",
+   "notice": 3,
+   "minutes": -60,
+   "why": "Palestine ends DST earlier than predicted, on 2020-10-24."
+  },
+  {
+   "release": "2020d",
+   "day": "2020-10-21",
+   "zone": "Asia/Hebron",
+   "first": "2020-10-24",
+   "notice": 3,
+   "minutes": -60,
+   "why": "Palestine ends DST earlier than predicted, on 2020-10-24."
+  },
+  {
+   "release": "2020e",
+   "day": "2020-12-22",
+   "zone": "Europe/Volgograd",
+   "first": "2020-12-27",
+   "notice": 5,
+   "minutes": -60,
+   "why": "Volgograd switches to Moscow time on 2020-12-27 at 02:00."
+  },
+  {
+   "release": "2021a",
+   "day": "2021-01-24",
+   "zone": "Africa/Juba",
+   "first": "2021-02-01",
+   "notice": 8,
+   "minutes": -60,
+   "why": "South Sudan changes from +03 to +02 on 2021-02-01 at 00:00."
+  },
+  {
+   "release": "2021b",
+   "day": "2021-09-24",
+   "zone": "Asia/Amman",
+   "first": "2022-02-25",
+   "notice": 154,
+   "minutes": 60,
+   "why": "Jordan now starts DST on February's last Thursday."
+  },
+  {
+   "release": "2021b",
+   "day": "2021-09-24",
+   "zone": "Pacific/Apia",
+   "first": "2021-09-26",
+   "notice": 2,
+   "minutes": -60,
+   "why": "Samoa no longer observes DST."
+  },
+  {
+   "release": "2021d",
+   "day": "2021-10-15",
+   "zone": "Pacific/Fiji",
+   "first": "2021-11-14",
+   "notice": 30,
+   "minutes": -60,
+   "why": "Fiji suspends DST for the 2021/2022 season."
+  },
+  {
+   "release": "2021e",
+   "day": "2021-10-21",
+   "zone": "Asia/Gaza",
+   "first": "2021-10-29",
+   "notice": 8,
+   "minutes": -60,
+   "why": "Palestine will fall back 10-29 (not 10-30) at 01:00."
+  },
+  {
+   "release": "2021e",
+   "day": "2021-10-21",
+   "zone": "Asia/Hebron",
+   "first": "2021-10-29",
+   "notice": 8,
+   "minutes": -60,
+   "why": "Palestine will fall back 10-29 (not 10-30) at 01:00."
+  },
+  {
+   "release": "2022a",
+   "day": "2022-03-15",
+   "zone": "Asia/Gaza",
+   "first": "2022-03-26",
+   "notice": 11,
+   "minutes": -60,
+   "why": "Palestine will spring forward on 2022-03-27, not -03-26."
+  },
+  {
+   "release": "2022a",
+   "day": "2022-03-15",
+   "zone": "Asia/Hebron",
+   "first": "2022-03-26",
+   "notice": 11,
+   "minutes": -60,
+   "why": "Palestine will spring forward on 2022-03-27, not -03-26."
+  },
+  {
+   "release": "2022b",
+   "day": "2022-08-10",
+   "zone": "America/Santiago",
+   "first": "2022-09-04",
+   "notice": 25,
+   "minutes": -60,
+   "why": "Chile's DST is delayed by a week in September 2022."
+  },
+  {
+   "release": "2022b",
+   "day": "2022-08-10",
+   "zone": "Pacific/Easter",
+   "first": "2022-09-04",
+   "notice": 25,
+   "minutes": -60,
+   "why": "Chile's DST is delayed by a week in September 2022."
+  },
+  {
+   "release": "2022b",
+   "day": "2022-08-10",
+   "zone": "Asia/Tehran",
+   "first": "2023-03-22",
+   "notice": 224,
+   "minutes": -60,
+   "why": "Iran no longer observes DST after 2022."
+  },
+  {
+   "release": "2022d",
+   "day": "2022-09-23",
+   "zone": "Asia/Gaza",
+   "first": "2022-10-28",
+   "notice": 35,
+   "minutes": 60,
+   "why": "Palestine transitions are now Saturdays at 02:00."
+  },
+  {
+   "release": "2022d",
+   "day": "2022-09-23",
+   "zone": "Asia/Hebron",
+   "first": "2022-10-28",
+   "notice": 35,
+   "minutes": 60,
+   "why": "Palestine transitions are now Saturdays at 02:00."
+  },
+  {
+   "release": "2022e",
+   "day": "2022-10-11",
+   "zone": "Asia/Amman",
+   "first": "2022-10-28",
+   "notice": 17,
+   "minutes": 60,
+   "why": "Jordan and Syria switch from +02/+03 with DST to year-round +03."
+  },
+  {
+   "release": "2022e",
+   "day": "2022-10-11",
+   "zone": "Asia/Damascus",
+   "first": "2022-10-28",
+   "notice": 17,
+   "minutes": 60,
+   "why": "Jordan and Syria switch from +02/+03 with DST to year-round +03."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "Pacific/Fiji",
+   "first": "2022-11-13",
+   "notice": 16,
+   "minutes": -60,
+   "why": "Fiji no longer observes DST."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Mexico_City",
+   "first": "2023-04-02",
+   "notice": 156,
+   "minutes": -60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Merida",
+   "first": "2023-04-02",
+   "notice": 156,
+   "minutes": -60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Monterrey",
+   "first": "2023-04-02",
+   "notice": 156,
+   "minutes": -60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Chihuahua",
+   "first": "2022-10-30",
+   "notice": 2,
+   "minutes": 60,
+   "why": "Chihuahua moves to year-round -06 on 2022-10-30."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Ojinaga",
+   "first": "2022-11-06",
+   "notice": 9,
+   "minutes": 60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Mazatlan",
+   "first": "2023-04-02",
+   "notice": 156,
+   "minutes": -60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022f",
+   "day": "2022-10-28",
+   "zone": "America/Bahia_Banderas",
+   "first": "2023-04-02",
+   "notice": 156,
+   "minutes": -60,
+   "why": "Mexico will no longer observe DST except near the US border."
+  },
+  {
+   "release": "2022g",
+   "day": "2022-11-29",
+   "zone": "America/Nuuk",
+   "first": "2023-10-29",
+   "notice": 334,
+   "minutes": 60,
+   "why": "Much of Greenland stops changing clocks after March 2023."
+  },
+  {
+   "release": "2022g",
+   "day": "2022-11-29",
+   "zone": "America/Ojinaga",
+   "first": "2023-03-12",
+   "notice": 103,
+   "minutes": 60,
+   "why": "The northern edge of Chihuahua changes to US timekeeping."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "Africa/Cairo",
+   "first": "2023-04-28",
+   "notice": 37,
+   "minutes": 60,
+   "why": "Egypt now uses DST again, from April through October."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "Africa/El_Aaiun",
+   "first": "2023-04-23",
+   "notice": 32,
+   "minutes": 60,
+   "why": "This year Morocco springs forward April 23, not April 30."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "America/Nuuk",
+   "first": "2024-03-31",
+   "notice": 375,
+   "minutes": 60,
+   "why": "Much of Greenland still uses DST from 2024 on."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "Africa/Casablanca",
+   "first": "2023-04-23",
+   "notice": 32,
+   "minutes": 60,
+   "why": "This year Morocco springs forward April 23, not April 30."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "Asia/Gaza",
+   "first": "2023-03-25",
+   "notice": 3,
+   "minutes": -60,
+   "why": "Palestine delays the start of DST this year."
+  },
+  {
+   "release": "2023a",
+   "day": "2023-03-22",
+   "zone": "Asia/Hebron",
+   "first": "2023-03-25",
+   "notice": 3,
+   "minutes": -60,
+   "why": "Palestine delays the start of DST this year."
+  },
+  {
+   "release": "2023b",
+   "day": "2023-03-23",
+   "zone": "Asia/Beirut",
+   "first": "2023-03-26",
+   "notice": 3,
+   "minutes": -60,
+   "why": "This year Lebanon springs forward April 20/21 not March 25/26. [This was reverted in 2023c.]"
+  },
+  {
+   "release": "2023c",
+   "day": "2023-03-28",
+   "zone": "Asia/Beirut",
+   "first": "2023-03-26",
+   "notice": -2,
+   "minutes": 60,
+   "why": "Model Lebanon's DST chaos by reverting data to tzdb 2023a."
+  },
+  {
+   "release": "2023d",
+   "day": "2023-12-21",
+   "zone": "Antarctica/Casey",
+   "first": "2023-10-22",
+   "notice": -60,
+   "minutes": -180,
+   "why": "Casey, Antarctica changed time zones five times since 2020."
+  },
+  {
+   "release": "2023d",
+   "day": "2023-12-21",
+   "zone": "Antarctica/Vostok",
+   "first": "2023-10-22",
+   "notice": -60,
+   "minutes": 60,
+   "why": "Vostok, Antarctica changed time zones on 2023-12-18."
+  },
+  {
+   "release": "2023d",
+   "day": "2023-12-21",
+   "zone": "America/Scoresbysund",
+   "first": "2024-03-31",
+   "notice": 101,
+   "minutes": -60,
+   "why": "Ittoqqortoormiit, Greenland changes time zones on 2024-03-31."
+  },
+  {
+   "release": "2024a",
+   "day": "2024-02-01",
+   "zone": "Asia/Almaty",
+   "first": "2024-03-01",
+   "notice": 29,
+   "minutes": -60,
+   "why": "Kazakhstan unifies on UTC+5 beginning 2024-03-01."
+  },
+  {
+   "release": "2024a",
+   "day": "2024-02-01",
+   "zone": "Asia/Qostanay",
+   "first": "2024-03-01",
+   "notice": 29,
+   "minutes": -60,
+   "why": "Kazakhstan unifies on UTC+5 beginning 2024-03-01."
+  },
+  {
+   "release": "2024a",
+   "day": "2024-02-01",
+   "zone": "Asia/Gaza",
+   "first": "2024-04-13",
+   "notice": 72,
+   "minutes": -60,
+   "why": "Palestine springs forward a week later after Ramadan."
+  },
+  {
+   "release": "2024a",
+   "day": "2024-02-01",
+   "zone": "Asia/Hebron",
+   "first": "2024-04-13",
+   "notice": 72,
+   "minutes": -60,
+   "why": "Palestine springs forward a week later after Ramadan."
+  },
+  {
+   "release": "2025a",
+   "day": "2025-01-15",
+   "zone": "America/Asuncion",
+   "first": "2025-03-23",
+   "notice": 67,
+   "minutes": 60,
+   "why": "Paraguay adopted permanent -03 starting spring 2024."
+  },
+  {
+   "release": "2026b",
+   "day": "2026-04-22",
+   "zone": "America/Vancouver",
+   "first": "2026-11-01",
+   "notice": 193,
+   "minutes": 60,
+   "why": "British Columbia moved to permanent -07 on 2026-03-09."
+  },
+  {
+   "release": "2026c",
+   "day": "2026-07-08",
+   "zone": "America/Edmonton",
+   "first": "2026-11-01",
+   "notice": 116,
+   "minutes": 60,
+   "why": "Alberta moved to permanent -06 on 2026-06-18."
+  },
+  {
+   "release": "2026c",
+   "day": "2026-07-08",
+   "zone": "Africa/El_Aaiun",
+   "first": "2026-09-20",
+   "notice": 74,
+   "minutes": -60,
+   "why": "Morocco plans to move back to permanent UTC, without daylight saving time transitions, on 2026-09-20 at 02:00. This also affects Western Sahara."
+  },
+  {
+   "release": "2026c",
+   "day": "2026-07-08",
+   "zone": "Africa/Casablanca",
+   "first": "2026-09-20",
+   "notice": 74,
+   "minutes": -60,
+   "why": "Morocco moves to permanent +00 on 2026-09-20."
+  },
+  {
+   "release": "2026d",
+   "day": "2026-09-11",
+   "zone": "America/Inuvik",
+   "first": "2026-11-01",
+   "notice": 51,
+   "minutes": 60,
+   "why": "Canada’s Northwest Territories moved to permanent -06 on 2026-08-21."
+  },
+  {
+   "release": "2026e",
+   "day": "2026-09-29",
+   "zone": "America/Winnipeg",
+   "first": "2026-11-01",
+   "notice": 33,
+   "minutes": 60,
+   "why": "Manitoba moves to permanent -05 on 2026-10-31."
+  },
+  {
+   "release": "2026f",
+   "day": "2026-10-27",
+   "zone": "America/Havana",
+   "first": "2026-11-01",
+   "notice": 5,
+   "minutes": 60,
+   "why": "Cuba will not fall back 2026-11-01; stays on -04 through 2027-11-07."
+  }
+ ],
+ "releases": [
+  "2015a",
+  "2026f",
+  65
+ ]
+}
